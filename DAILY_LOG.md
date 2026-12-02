@@ -2848,3 +2848,8 @@
 
 ---
 
+### Log Entry: 2026-12-02 13:59:12
+> Write tests not to find bugs, but to document behavior.
+
+---
+
