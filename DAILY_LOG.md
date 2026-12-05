@@ -2873,3 +2873,8 @@
 
 ---
 
+### Log Entry: 2026-12-05 22:44:16
+> A senior dev knows when to use a library and when to build it.
+
+---
+
