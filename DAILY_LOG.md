@@ -2878,3 +2878,8 @@
 
 ---
 
+### Log Entry: 2026-12-06 13:47:07
+> Don't repeat yourself (DRY) but avoid premature abstraction.
+
+---
+
