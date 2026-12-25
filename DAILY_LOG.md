@@ -3028,3 +3028,8 @@
 
 ---
 
+### Log Entry: 2026-12-25 11:41:26
+> Keep your React components small and focused on a single responsibility.
+
+---
+
